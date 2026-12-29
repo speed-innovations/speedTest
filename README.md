@@ -2,11 +2,15 @@
 
 **Built for Speed Innovation** · Campus Hiring Made Intelligent
 
+🔗 **Live app:** https://speedinnovations-speedtest.vercel.app
+
 ---
 
-## 🚀 Deployment (Render)
+## 🚀 Deployment
 
-Production runs on **Render**: https://speedtest-45s1.onrender.com
+Production runs on **Vercel**: https://speedinnovations-speedtest.vercel.app
+
+The steps below cover the earlier Render setup.
 
 ### How a commit reaches production
 
@@ -79,7 +83,7 @@ npm test         # integration tests included; needs DATABASE_URL
 | `DIRECT_URL` | Supabase session connection, port 5432 — used by `prisma migrate` for DDL and by the maintenance scripts |
 | `DATABASE_CA_CERT_B64` | Base64 of the Supabase Root 2021 CA. Pins TLS so the connection is verified rather than trusted blindly. Leave **unset** when pointing at a local database |
 | `NEXTAUTH_SECRET` | Random 32-char secret (`openssl rand -base64 32`) |
-| `NEXTAUTH_URL` | Public https origin in production, e.g. `https://speedtest-45s1.onrender.com`. Auth callbacks break if this is left as localhost |
+| `NEXTAUTH_URL` | Public https origin in production, e.g. `https://speedinnovations-speedtest.vercel.app`. Auth callbacks break if this is left as localhost |
 | `BREVO_API_KEY` | Brevo v3 API key (`xkeysib-…`) for transactional email |
 | `EMAIL_FROM` | Sender address, verified in Brevo |
 | `NEXT_PUBLIC_APP_URL` | Public app URL. Optional on Render — `getBaseUrl()` falls back to `RENDER_EXTERNAL_URL`, which Render sets automatically |
@@ -276,7 +280,7 @@ handshake with a misleading certificate error.
 | Code highlighting | prism-react-renderer |
 | Email | Brevo HTTP API |
 | Excel | SheetJS (xlsx) |
-| Hosting | Render |
+| Hosting | Vercel |
 | DB Hosting | Supabase (free tier) |
 | CI/CD | GitHub Actions → Render |
 
